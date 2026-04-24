@@ -1,0 +1,109 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.local
+.env.*.local
+
+# keep template
+!.env.example
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Pytest / coverage / cache
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+
+# =========================
+# Type checker / lint
+# =========================
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.tox/
+.nox/
+
+# =========================
+# Build / packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# =========================
+# Local databases / temp files
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Local storage / generated outputs
+# 按你后续实际目录名再补
+# =========================
+storage/
+uploads/
+outputs/
+tmp/
+temp/
+
+# =========================
+# Alembic cache (迁移脚本要保留)
+# =========================
+alembic/__pycache__/
+
+# =========================
+# Test artifacts
+# =========================
+junit.xml
+test-results/
+
+# =========================
+# Misc
+# =========================
+*.swp
+*.swo
+
+
+.pytest_tmp/
+test_runtime/
